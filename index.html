@@ -661,7 +661,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
           <dt>集合</dt><dd>6月28日（月）朝8時<br>ミュンヘン空港<br><span class="ics-s">ANA（全日空）の直行便なら、日本を6月27日（日）の夜に出発し、当日朝の集合に間に合う見込みです。2027年夏の時刻が出たら（12月ごろ）、間に合う便をご案内します。<br>帰国は7月4日（日）が目安です。<br>6月24日の商談会にも出る方は、6月23日ごろまでの現地入りが目安です。</span></dd>
           <dt>解散</dt><dd>7月3日（土）朝<br>タナホフから電車でミュンヘン空港へ<br><span class="ics-s">8時半ごろ着の予定です（2027年夏の時刻が出たら、間に合う便をお知らせします）</span></dd>
           <dt>場所</dt><dd>南ドイツ・バイエルン<br>ビオホテル<span class="nw">「タナホフ」</span></dd>
-          <dt>定員</dt><dd><b>10名</b>（ご招待・お申し込み順）<br>10名になった時点で締め切ります<br>日本在住の方が対象です</dd>
+          <dt>定員</dt><dd><b>10名</b>（ご招待・お申し込み順）<br>10名になった時点で締め切ります</dd>
         </dl>
         <p class="ic-note">最少催行人数は4名です。開催の確定は、決まり次第お知らせします。4名に満たない場合は開催を見送り、お支払いいただいた参加費を全額お返しします。</p>
       </div>
@@ -856,7 +856,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
   // 申込受付＝ページ内フォーム → 受付GAS（有料申込_2026の「未来会議ツアー2027」タブに記録・申込者へ自動返信・hi@iob.bio へ通知）
   // → カード・PayPalはそのまま決済ページへ／銀行振込は完了画面（振込先は自動返信メール）
   var GAS_URL = "https://script.google.com/macros/s/AKfycbwLdDy8T0zXUH4qG-tqceNv7b5TTRAS2qjT_m0gNNl0d3CenlJ50adATHwzZu82KgBb/exec";
-  // お席確保代€500の決済ページ（日本在住の方向け）。URLが空のあいだ、そのボタンは表示しない
+  // お席確保代€500の決済ページ。URLが空のあいだ、そのボタンは表示しない
   var PAY_LINKS = { Stripe: "https://buy.stripe.com/6oU8wQ1Af3EocKl0wj1kA1i", PayPal: "https://www.paypal.com/ncp/payment/7KJEWTWZR4PB2" };
   var SRC = (function(){
     var s = (new URLSearchParams(location.search).get("src") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 20);
@@ -877,7 +877,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
     var sub = e.submitter || document.activeElement;
     var method = sub && sub.getAttribute ? sub.getAttribute("data-method") : "";
     var name = form.name.value.trim(), roman = form.roman.value.trim(), email = form.email.value.trim(), address = form.address.value.trim(), note = form.note.value.trim();
-    var region = "日本在住"; // このツアーは日本在住の方向け（本人 2026-10-22）
+    var region = "日本在住"; // 画面では地域を聞かない。この値は受付GASの自動返信の振込先の分岐に使う
     // 6/24ミュンヘンの商談会に関心がある人の印（本人 2026-11-16）。GASは note をそのまま記録・通知するので、note の先頭に付ける
     var challenge = document.getElementById("f-challenge").value.trim();
     if (challenge) note = "【次の一年の挑戦】" + challenge + (note ? "\n" + note : "");
