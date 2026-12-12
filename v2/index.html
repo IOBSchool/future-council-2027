@@ -80,7 +80,15 @@ p:last-child{margin-bottom:0}
 .film.fl img{aspect-ratio:4/3}
 .sec-film{padding:8px 0 34px}
 .bleed-film{margin:26px calc(-1 * max(20px,env(safe-area-inset-left,0px)))}
-.bleed-film .film-hint,.sec-film .film-hint{margin:0}
+.bleed-film .film-hint,.sec-film .pblock{padding:6px 0 30px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0}
+.pgrid figure{margin:0}
+.pgrid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.pgrid figure.w{grid-column:1/-1}
+.pgrid figure.w img{aspect-ratio:4/3}
+.pcap{margin:8px 0 0;font-size:12.5px;color:var(--sub);text-align:right;letter-spacing:.04em}
+#s6 .pgrid{margin-top:26px}
+.film-hint{margin:0}
 .film-hint{font-size:12px;color:var(--sub);text-align:right;padding-right:max(20px,env(safe-area-inset-right,0px));letter-spacing:.1em}
 
 /* ===== 全幅の写真 ===== */
@@ -481,16 +489,18 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 <p>会社の未来を考える時間はあっても、自分自身の未来を考える時間は、意識してつくらなければなかなか持てないものです。</p>
 <p>自分はこれから何を実現したいのか。<br>誰と、どんな時間を過ごしたいのか。</p>
 <p class="lead-strong">ペースを落とした先には、これからの自分の人生を決め直す時間があります。</p></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2026_020.jpg" alt="タナホフの庭から見た、山あいの村" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_083.jpg" alt="大きな窓のそばの食卓で笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_group2.jpg" alt="ラウンジのソファに集まった仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
 <section id="s1b" class="sec bg-linen"><div class="wrap c"><h2>日常から離れる理由。</h2>
 <p>責任を持つ人ほど、日常の中では自分のための時間を後回しにしがちです。</p>
 <p>自分がいなくても会社が回る今だからこそ、5泊6日という時間を自分のために使うことができます。</p>
 <p>開催日程は約半年前から決まっています。今から、ご自身のための6日間を確保しておいてください。</p></div></section>
-<div class="sec-film bg-linen"><div class="film fl"><figure><img src="../img/y2026_020.jpg" alt="タナホフの庭から見た、山あいの村" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_083.jpg" alt="大きな窓のそばの食卓で笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_group2.jpg" alt="ラウンジのソファに集まった仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_311.jpg" alt="山を望むプールサイドのデッキ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026s_museum_meadow.jpg" alt="野外博物館の草地で話を聞く仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026s_munich_street.jpg" alt="ミュンヘンの街で手を広げる仲間たち" loading="lazy" decoding="async"></figure></div><p class="film-hint">2026年 ビオホテルツアーにて　→</p></div>
+<div class="pblock bg-linen"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2019_044.jpg" alt="夕暮れのタナホフの庭でくつろぐ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_002.jpg" alt="大きな窓のそばで笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_021.jpg" alt="カラフルなパラソルの下で乾杯する仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
 <section id="s2" class="sec bg-forest"><figure class="ph-wide"><img src="../img/y2026_187.jpg" alt="山を望む屋外プール" loading="lazy" decoding="async"><figcaption>山を眺める屋外プール<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure><div class="wrap c"><h2>南ドイツで過ごす、<br>自分のための5泊6日。</h2>
 <p>私たちが6日間を過ごすのは、南ドイツ・バイエルンにあるビオホテル「タナホフ」です。</p>
 <p>山を眺めながら泳ぐ朝も、何もしない午前中も、仲間と未来を語り合う夜もあります。</p>
 <p>この6日間で、自分の意識、体、そして過去と未来に向き合う時間をつくります。</p>
 <div class="three" style="text-align:left"><div><b>意識｜自分は何を望んでいるのか</b><p>朝の静けさの中で、今、自分が本当に望んでいることを紙に書き出します。</p></div><div><b>体｜何も決めない朝</b><p>カウベルの音で目を覚まし、山を眺め、プールやサウナで頭を空っぽにして、何も決めない朝を過ごします。</p></div><div><b>過去と未来｜これまでと、これから</b><p>夜は暖炉のある部屋で、これまで自分が歩んできた人生と、これから実現したい未来を仲間と語り合います。</p></div></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2018_052.jpg" alt="山の展望台に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_027.jpg" alt="長いテーブルで食事をする仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_036.jpg" alt="ハーブの庭で葉に触れる仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p></div></div>
 <section id="s3" class="sec bg-paper"><div class="wrap"><div class="c"><p class="pill">こんなところ</p><h2>私たちが6日間を過ごす、<br>南ドイツのタナホフ。</h2>
 <p>朝はカウベルの音で目を覚まし、窓の外には一面の緑が広がる。</p>
 <p>山を眺めながらプールで泳ぎ、オーガニック100％のお食事をいただく。</p>
@@ -507,6 +517,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 <p>自分の会社は、何を大切にし、誰の幸せに貢献していきたいのか。</p>
 <p>経営者のみなさんにも、ご自身の会社と重ね合わせながら、このホテルで過ごしていただきたいです。</p></div><div class="bund"><span class="bno">04</span><h3>100年以上、<br>家族で受け継いできた場所。</h3><div class="ph" style="margin:0 0 12px"><img src="../img/y2026_room.jpg" alt="木の床と、緑が見える窓のあるタナホフの客室" loading="lazy" decoding="async" style="border-radius:8px"></div><p>タナホフの歴史は、1920年に一人の医師が1600年代の農場を改築し、療養所をつくったことから始まりました。</p>
 <p>その医師の家族が100年以上にわたって経営を受け継ぎ、現在は4代目がタナホフを経営しています。</p></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2026_311.jpg" alt="山を望むプールサイドのデッキ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_046.jpg" alt="野菜と魚の一皿" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_040.jpg" alt="アトリエで絵を描く時間" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
 <section id="s3b" class="sec bg-linen"><div class="wrap c"><img class="star-logo" src="../img/tannerhof_star_logo.png" alt="タナホフのロゴの星" width="72" height="76" decoding="async"><h2>タナホフの星に<br>込められた考え方。</h2>
 <p>私は以前、現地でタナホフのロゴに描かれている星の意味を教えていただきました。</p>
 <p class="saying">「下に土地があるというイメージで、上が空。その間に私たちは生きることを許されている」</p>
@@ -514,6 +525,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 <p>星の5つの先は、水・植物・栄養・運動・心を表しています（クナイプの考え方）。</p>
 <p>私たちが生きていく上で大切にしたいものを、タナホフはホテル全体で表現しています。</p>
 <p class="lead-strong">あなたは、ご自身が大切にしている考え方を、日々の暮らしや会社の経営の中でどのように表現していますか？</p></div></section>
+<div class="pblock bg-linen"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2019_080.jpg" alt="湖のほとりの芝生でくつろぐ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_032.jpg" alt="木の床の部屋でのヨガ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_053.jpg" alt="キャンドルのともる夕食の席" loading="lazy" decoding="async"></figure><figure class="w"><img src="../img/y2019_093.jpg" alt="暖炉のあるラウンジ" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
 <section id="s4" class="sec bg-paper"><div class="wrap"><div class="c"><p class="pill">2026年の5泊6日</p><h2>思いきり楽しむ。<br>何もしない時間も楽しむ。</h2>
 <p>私たちは、この6日間に予定を詰め込みません。</p>
 <p>ホテルのプログラムを楽しむことも、湖で泳ぐことも、山を眺めながら一人で過ごすこともできます。</p>
@@ -537,6 +549,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
       <a class="iglink" href="https://www.instagram.com/reel/DbMJ9R9oyxl/" target="_blank" rel="noopener">Instagramで動画を見る</a>
     </div>
 <p class="c">2026年、私たちはタナホフでこんな時間を過ごしました。</p><ol class="dayflow"><li><b>朝</b>カウベルの音で目を覚まし、オーガニックの朝食を楽しみました。</li><li><b>午前</b>ホテルのプログラムに自由に参加したり、それぞれの時間を過ごしたりしました。</li><li><b>午後</b>プールやサウナを楽しみ、自由に時間を過ごしました。</li><li><b>夕方</b>山あいの村の美しい夕焼けを楽しみました。</li><li><b>夜</b>仲間と一緒に夕食をいただきました。</li></ol><div class="afterc"><p class="pill pill-o">暖炉の部屋</p><p>2027年は、希望する方には、夜は毎晩最大30分間、2名までが語れる時間があります。</p></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2018_007.jpg" alt="自転車で出かける仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_001.jpg" alt="ゴンドラから山を眺める仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_022.jpg" alt="村を見下ろす丘での記念写真" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p></div></div>
 <section id="voices" class="sec bg-paper">
   <div class="wrap">
     <div class="c">
@@ -570,13 +583,13 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
     <a class="btn" href="#apply" data-cta="voices">お席を確保する</a>
   </div>
 </section>
-<div class="sec-film bg-paper"><div class="film fl"><figure><img src="../img/y2019_044.jpg" alt="夕暮れのタナホフの庭でくつろぐ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_002.jpg" alt="大きな窓のそばで笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_080.jpg" alt="湖のほとりの芝生でくつろぐ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_032.jpg" alt="木の床の部屋でのヨガ" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_069.jpg" alt="山あいの駅で電車の前に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_053.jpg" alt="キャンドルのともる夕食の席" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_082.jpg" alt="ワークショップを楽しむ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_021.jpg" alt="カラフルなパラソルの下で乾杯する仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_019.jpg" alt="バーで笑い合う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_093.jpg" alt="暖炉のあるラウンジ" loading="lazy" decoding="async"></figure></div><p class="film-hint">2019年 ビオホテルツアーにて　→</p></div>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2019_069.jpg" alt="山あいの駅で電車の前に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_082.jpg" alt="ワークショップを楽しむ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2019_019.jpg" alt="バーで笑い合う仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
 <section id="s6" class="sec bg-mist"><div class="wrap c"><p class="pill">私からのメッセージ</p><h2>私が、この森に<br>戻り続ける理由。</h2>
 <p>私は2017年から2021年までに5回、2026年の夏に6回目のタナホフを訪れました。</p>
 <p>コロナ禍までは、作家の四角大輔さんと一緒にタナホフへのツアーを主催していました。</p>
 <p>四角さんは、音楽プロデューサーとして平井堅さんや絢香さん、Superflyなどを手がけ、10回のミリオンヒットを記録した方です。レコード会社を辞めた後はニュージーランドの湖畔の森に移住し、現在はご家族と自給自足に近い暮らしを送りながら、『超ミニマル主義』などの著書を通じて、ご自身の生き方を伝えています。</p>
 <p>世界中を旅してきた四角さんも、タナホフを「世界で一番素晴らしいホテル」とおっしゃって、3回もこの場所に戻ってきました。</p>
-<div class="bleed-film"><div class="film fl"><figure><img src="../img/y2018_052.jpg" alt="山の展望台に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_027.jpg" alt="長いテーブルで食事をする仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_036.jpg" alt="ハーブの庭で葉に触れる仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_007.jpg" alt="自転車で出かける仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_001.jpg" alt="ゴンドラから山を眺める仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_022.jpg" alt="村を見下ろす丘での記念写真" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_062.jpg" alt="ピアノのある部屋での集合写真" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_076.jpg" alt="笑顔の仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_086.jpg" alt="ピアノのあるホールでくつろぐ仲間たち" loading="lazy" decoding="async"></figure></div><p class="film-hint">2018年 ビオホテルツアーにて　→</p></div>
+<div class="pgrid"><figure class="w"><img src="../img/y2018_062.jpg" alt="ピアノのある部屋での集合写真" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_076.jpg" alt="笑顔の仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2018_086.jpg" alt="ピアノのあるホールでくつろぐ仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p>
 <p>私がタナホフに戻り続けるのは、こんなに素晴らしい場所がこの世に存在するんだろうかと思うほど、この場所が大好きだからです。</p>
 <p>ここは、オーガニックだけでは説明しきれない場所です。<br>多分、来た人にしかわからないと思います。</p>
 <p>2017年に参加してくださった「道草」主宰の志知純子さんは、その後、会社員を卒業し、東京から長野へ移住されました。</p>
@@ -586,10 +599,11 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 <p>毎年、この森で会って、お互いが叶えたい未来を語り合える。</p>
 <p>そんな仲間との時間を、私は大切にしていきたいです。</p>
 <p class="sign c">レムケなつこ</p></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="../img/y2026s_museum_meadow.jpg" alt="野外博物館の草地で話を聞く仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026s_munich_street.jpg" alt="ミュンヘンの街で手を広げる仲間たち" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_291.jpg" alt="ホテルの庭の古木" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
 <section id="s8b" class="sec bg-paper"><div class="wrap c"><h2>タナホフで決めたことを、<br>日常へ。</h2><div class="afterc" style="text-align:left"><p>帰る朝には、みなさんにご自身で決めたこれからの一文を言葉にしていただきます。</p>
 <p>帰国の約1か月後には、動かし始めた一歩を同じ仲間と確かめるオンラインの振り返り会を1回開催します（任意参加・日時と実施方法は決まり次第お知らせします）。</p>
 <p>その後も、参加者のグループの中で、会いたい人同士が自由に会うことができます。</p></div></div></section>
-<div class="sec-film bg-paper"><div class="film"><figure><img src="../img/y2026_046.jpg" alt="野菜と魚の一皿" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_040.jpg" alt="アトリエで絵を描く時間" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_291.jpg" alt="ホテルの庭の古木" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_045.jpg" alt="森へ続く山道" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_021.jpg" alt="山と空を映す屋外プール" loading="lazy" decoding="async"></figure></div><p class="film-hint">2026年 ビオホテルツアーにて　→</p></div>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure><img src="../img/y2026_021.jpg" alt="山と空を映す屋外プール" loading="lazy" decoding="async"></figure><figure><img src="../img/y2026_045.jpg" alt="森へ続く山道" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
 <section id="info" class="sec bg-mist">
   <div class="wrap">
     <div class="c"><p class="pill">日程・参加費・キャンセル</p>
