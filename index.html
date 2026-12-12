@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>オーガニック未来会議 2027｜タナホフ</title>
-<meta name="description" content="あなたのオーガニック事業を、ワンランク上へ。人生を変えるかもしれない、南ドイツの5泊6日。">
+<title>経営者・起業家のためのリトリート｜タナホフ 2027</title>
+<meta name="description" content="南ドイツの美しい山あいの村で、自分の意識、体、そして過去と未来に向き合う6日間。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iobschool.github.io/future-council-2027/">
-<meta property="og:title" content="オーガニック未来会議 2027｜タナホフ">
-<meta property="og:description" content="あなたのオーガニック事業を、ワンランク上へ。人生を変えるかもしれない、南ドイツの5泊6日。">
+<meta property="og:title" content="経営者・起業家のためのリトリート｜タナホフ 2027">
+<meta property="og:description" content="南ドイツの美しい山あいの村で、自分の意識、体、そして過去と未来に向き合う6日間。">
 <meta property="og:image" content="https://iobschool.github.io/future-council-2027/img/y2019_group_big.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,6 +76,19 @@ p:last-child{margin-bottom:0}
 .film figure{flex:0 0 74%;max-width:420px;scroll-snap-align:center;margin:0}
 .film img{aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 .film figcaption{font-size:12.5px;color:var(--sub);padding-top:6px;letter-spacing:.06em}
+.film.fl figure{flex:0 0 84%;max-width:520px}
+.film.fl img{aspect-ratio:4/3}
+.sec-film{padding:8px 0 34px}
+.bleed-film{margin:26px calc(-1 * max(20px,env(safe-area-inset-left,0px)))}
+.bleed-film .film-hint,.sec-film .pblock{padding:6px 0 30px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0}
+.pgrid figure{margin:0}
+.pgrid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.pgrid figure.w{grid-column:1/-1}
+.pgrid figure.w img{aspect-ratio:4/3}
+.pcap{margin:8px 0 0;font-size:12.5px;color:var(--sub);text-align:right;letter-spacing:.04em}
+#s6 .pgrid{margin-top:26px}
+.film-hint{margin:0}
 .film-hint{font-size:12px;color:var(--sub);text-align:right;padding-right:max(20px,env(safe-area-inset-right,0px));letter-spacing:.1em}
 
 /* ===== 全幅の写真 ===== */
@@ -260,6 +273,10 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 .note-s{font-size:13px;color:var(--sub);line-height:1.8}
 .ph-cap{font-size:13px;opacity:.72;text-align:center;margin:8px 0 0;letter-spacing:.04em;line-height:1.7}
 .bg-forest .ph-wide figcaption{color:#c9d4b8}
+.star-logo{display:block;width:72px;height:auto;margin:0 auto 18px}
+.star-fig{max-width:440px;margin:28px auto}
+.star-fig img{aspect-ratio:auto;object-fit:contain;border-radius:6px;box-shadow:0 6px 18px rgba(40,50,40,.12)}
+.star-fig figcaption{font-size:13.5px;color:var(--sub);text-align:center;padding-top:10px}
 .cap-yr{display:block;font-size:12px;opacity:.72;margin-top:3px;letter-spacing:.04em}
 .h7-fee{font-size:12px;margin:8px 0 0;letter-spacing:.04em;line-height:1.6;text-shadow:0 1px 6px rgba(0,25,50,.6)}
 .h7-cap{font-size:11px;opacity:.85;margin:10px 0 0;letter-spacing:.06em;text-shadow:0 1px 6px rgba(0,25,50,.6)}
@@ -411,7 +428,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 .ics-p small{display:block;font-size:12px;color:var(--sub);margin-top:2px}
 .ics-early{border:2px solid var(--accent);background:#fdf5ef}
 .ics-early .ics-tag,.ics-early b{color:var(--accent)}
-.ic-sum .ics-dl{display:grid;grid-template-columns:3.4em 1fr;margin:0 0 12px;border-top:1px solid var(--line)}
+.ic-sum .ics-dl{display:grid;grid-template-columns:auto 1fr;column-gap:16px;margin:0 0 12px;border-top:1px solid var(--line)}
 .ic-sum .ics-dl dt,.ic-sum .ics-dl dd{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.6;margin:0}
 .ic-sum .ics-dl dt{font-weight:700;color:var(--sub)}
 .ic-sum .ics-dl b{font-size:17px;color:var(--forest)}
@@ -433,73 +450,110 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 .bg-forest .afterc p.pill-o{color:var(--accent-d)}
 .bring3 .bring3-h{line-height:1.7;margin-bottom:12px}
 </style>
+<style>
+.three{display:grid;gap:12px;margin:24px 0 0}
+.three div{background:var(--forest2);border-radius:10px;padding:16px 18px;border:1px solid rgba(255,255,255,.08)}
+.three b{display:block;font-family:var(--serif);font-size:17px;color:#fbf8f1;margin-bottom:4px}
+.three p{margin:0;font-size:15px;line-height:1.85}
+.bund{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 18px;margin:18px 0}
+.bund h3{font-family:var(--serif);font-size:19px;line-height:1.6;color:var(--forest);margin:0 0 10px}
+.bund p{font-size:15px;line-height:1.9;margin:0 0 10px}
+.bund .bno{font-family:var(--latin);font-style:italic;color:var(--accent-d);font-size:15px;display:block;margin-bottom:2px}
+.dayflow{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px}
+.dayflow li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 70px;position:relative;font-size:15px;line-height:1.8}
+.dayflow li b{position:absolute;left:16px;top:12px;font-family:var(--serif);color:var(--forest)}
+.bigq{font-family:var(--serif);font-weight:700;font-size:clamp(19px,5.4vw,24px);line-height:1.8;color:#fbf8f1;text-align:center;margin:28px 0}
+</style>
 </head>
 <body>
 
 <header class="hero7">
   <div class="h7-ph"><img src="img/y2026s_hike_meadow.jpg" alt="青空の下、草原で手を振る2026年ビオホテルツアーの仲間たち" fetchpriority="high"></div>
   <div class="h7-in">
-    <p class="h7-lab">ご招待｜オーガニック未来会議 2027</p>
+    <p class="h7-lab">経営者・起業家のためのリトリート</p>
     <div class="h7-line"></div>
-    <h1>あなたの<br>オーガニック事業を、<br>ワンランク上へ。</h1>
-    <p class="h7-sub"><b>人生を変えるかもしれない、<br>南ドイツの5泊6日。</b><br>本場ドイツで、仲間と語り合う時間があるから、<br>帰国してから、またさらに飛躍できる。</p>
+    <h1>6日間、<br>日常から離れませんか？</h1>
+    <p class="h7-sub"><b>やりたいことはたくさんある。<br>でも、もう少しペースを落とす時間も欲しい。</b></p>
   </div>
   <div class="h7-bot">
-    <p class="h7-pr">帰国後人生を変えてきた仲間がいます。</p>
-    <p class="h7-ft">2027.6.27–7.2｜南ドイツ・5泊6日｜ご招待・10名（お申し込み順）</p>
+    <p class="h7-ft">2027年6月27日（日）〜7月2日（金）｜南ドイツ・ビオホテル「タナホフ」｜5泊6日｜ご招待・定員10名</p>
     <a class="h7-btn" href="#apply" data-cta="fv">お席を確保する</a>
     <p class="h7-cap">写真：2026年 ビオホテルツアー参加者</p>
   </div>
 </header>
-
-<!-- 6章のつづき：仲間の言葉（特別な見せ方） -->
-<section id="chg-top" class="sec bg-forest words-sec">
-  <div class="wrap c">
-    <p class="place-lab">南ドイツ・ビオホテル「タナホフ」</p>
-    <p class="lead-strong">ここで、仲間と<br>挑戦を語り合います。</p>
-    <p class="pill pill-d">2026年 ビオホテルツアー参加者の言葉</p>
-    <div class="words3">
-      <p><span class="wq">“</span>魂が<br>戻る場所</p>
-      <p><span class="wq">“</span>はじめて来たのに、<br>どこかで来たことがあると<br>感じる場所</p>
-      <p><span class="wq">“</span>ここだけ<br>温かい結界があると<br>体感できる場所</p>
+<section id="s1" class="sec bg-paper"><div class="wrap c"><p class="lead-strong" style="margin-top:0">南ドイツの美しい山あいの村で、自分の意識、体、そして過去と未来に向き合う6日間。<br>自分が本当にやりたいことを思い出し、次の一年をどう過ごすかを仲間と考える旅です。</p><h2>自分のために、<br>ペースを落とす時間。</h2>
+<p>仕事は楽しいし、実現したいこともたくさんある。<br>でも、たまにはもう少しゆっくり過ごしたい。</p>
+<p>そんなことを思う瞬間はありませんか？</p>
+<p>幹部会議のあと、自分の次の構想を練るために空けていた30分を、翌日の資料の確認に使ってしまう。</p>
+<p>久しぶりに会った尊敬する経営者から「今、いちばんやりたいことは何？」と聞かれて、自分のことよりも先に会社のことを話している。</p>
+<p>会社の未来を考える時間はあっても、自分自身の未来を考える時間は、意識してつくらなければなかなか持てないものです。</p>
+<p>自分はこれから何を実現したいのか。<br>誰と、どんな時間を過ごしたいのか。</p>
+<p class="lead-strong">ペースを落とした先には、これからの自分の人生を決め直す時間があります。</p></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2026_020.jpg" alt="タナホフの庭から見た、山あいの村" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_083.jpg" alt="大きな窓のそばの食卓で笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_group2.jpg" alt="ラウンジのソファに集まった仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
+<section id="s1b" class="sec bg-linen"><div class="wrap c"><h2>日常から離れる理由。</h2>
+<p>責任を持つ人ほど、日常の中では自分のための時間を後回しにしがちです。</p>
+<p>自分がいなくても会社が回る今だからこそ、5泊6日という時間を自分のために使うことができます。</p>
+<p>開催日程は約半年前から決まっています。今から、ご自身のための6日間を確保しておいてください。</p></div></section>
+<div class="pblock bg-linen"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2019_044.jpg" alt="夕暮れのタナホフの庭でくつろぐ" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_002.jpg" alt="大きな窓のそばで笑う仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_021.jpg" alt="カラフルなパラソルの下で乾杯する仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
+<section id="s2" class="sec bg-forest"><figure class="ph-wide"><img src="img/y2026_187.jpg" alt="山を望む屋外プール" loading="lazy" decoding="async"><figcaption>山を眺める屋外プール<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure><div class="wrap c"><h2>南ドイツで過ごす、<br>自分のための5泊6日。</h2>
+<p>私たちが6日間を過ごすのは、南ドイツ・バイエルンにあるビオホテル「タナホフ」です。</p>
+<p>山を眺めながら泳ぐ朝も、何もしない午前中も、仲間と未来を語り合う夜もあります。</p>
+<p>この6日間で、自分の意識、体、そして過去と未来に向き合う時間をつくります。</p>
+<div class="three" style="text-align:left"><div><b>意識｜自分は何を望んでいるのか</b><p>朝の静けさの中で、今、自分が本当に望んでいることを紙に書き出します。</p></div><div><b>体｜何も決めない朝</b><p>カウベルの音で目を覚まし、山を眺め、プールやサウナで頭を空っぽにして、何も決めない朝を過ごします。</p></div><div><b>過去と未来｜これまでと、これから</b><p>夜は暖炉のある部屋で、これまで自分が歩んできた人生と、これから実現したい未来を仲間と語り合います。</p></div></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2018_052.jpg" alt="山の展望台に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_027.jpg" alt="長いテーブルで食事をする仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_036.jpg" alt="ハーブの庭で葉に触れる仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p></div></div>
+<section id="s3" class="sec bg-paper"><div class="wrap"><div class="c"><p class="pill">こんなところ</p><h2>私たちが6日間を過ごす、<br>南ドイツのタナホフ。</h2>
+<p>朝はカウベルの音で目を覚まし、窓の外には一面の緑が広がる。</p>
+<p>山を眺めながらプールで泳ぎ、オーガニック100％のお食事をいただく。</p>
+<p>タナホフは、私が何度も訪れている、南ドイツの山あいの村にあるビオホテルです。</p></div><div class="bund"><span class="bno">01</span><h3>日常からログアウトする贅沢。</h3><div class="ph" style="margin:0 0 12px"><img src="img/y2026s_hike_view.jpg" alt="山の展望台に立つ仲間たち" loading="lazy" decoding="async" style="border-radius:8px"></div><p>タナホフでは、何もしない時間も、思いきり体を動かす時間も、自分で選ぶことができます。</p>
+<p>ヨガ、ピラティス、アクアトレーニング、ノルディックウォーキング、野生ハーブを探す山歩きなど、ホテルでは1日に約5つの無料プログラムが開催されています。</p>
+<p>湧き水の温室プール、ハーブバス、サウナ、トレーニングルームも自由に利用できます。</p>
+<p>森のそばにある木のタワーを訪れるのも楽しみの一つです。<br>私たちが訪れるのは、雪解け水の湖で泳ぐこともできる季節です。</p></div><div class="bund"><span class="bno">02</span><h3>本物が、細部にまで通う場所。</h3><div class="ph" style="margin:0 0 12px"><img src="img/y2026_073.jpg" alt="野菜たっぷりのサラダとスープ" loading="lazy" decoding="async" style="border-radius:8px"></div><p>タナホフのお食事は、オーガニック100％です。<br>ホテルの水道水には、湧き水が使われています。</p>
+<p>毎日肌に触れるリネンや石けん、シャンプーから、建物の建材や内装材に至るまで、ホテルはオーガニックを大切にしています。</p>
+<p>木の床のあるお部屋で過ごし、窓から緑を眺める。</p>
+<p>オーガニックの本質は、現地で五感で感じてはじめてわかるものだと、私は思っています。</p></div><div class="bund"><span class="bno">03</span><h3>経営者としても、<br>訪れてほしい場所。</h3><div class="ph" style="margin:0 0 12px"><img src="img/y2026_035.jpg" alt="山のふもとに建つタナホフ" loading="lazy" decoding="async" style="border-radius:8px"></div><p>タナホフでは、会社の価値を利益ではなく「みんなの幸せにどれだけ貢献したか」で測る経営をしています（公共善経済のモデル企業）。</p>
+<p>ホテルの建物や空間も、お客さま同士のつながりが自然に生まれるように考えてつくられています。</p>
+<p>タナホフは、大切にしてきたものを守りながら、今も進化し続けています。</p>
+<p>2026年には、270度の山々を眺めながら泳げる25mの屋外プールなど、ホテルの設備も新しくなりました。</p>
+<p>自分の会社は、何を大切にし、誰の幸せに貢献していきたいのか。</p>
+<p>経営者のみなさんにも、ご自身の会社と重ね合わせながら、このホテルで過ごしていただきたいです。</p></div><div class="bund"><span class="bno">04</span><h3>100年以上、<br>家族で受け継いできた場所。</h3><div class="ph" style="margin:0 0 12px"><img src="img/y2026_room.jpg" alt="木の床と、緑が見える窓のあるタナホフの客室" loading="lazy" decoding="async" style="border-radius:8px"></div><p>タナホフの歴史は、1920年に一人の医師が1600年代の農場を改築し、療養所をつくったことから始まりました。</p>
+<p>その医師の家族が100年以上にわたって経営を受け継ぎ、現在は4代目がタナホフを経営しています。</p></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2026_311.jpg" alt="山を望むプールサイドのデッキ" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_046.jpg" alt="野菜と魚の一皿" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_040.jpg" alt="アトリエで絵を描く時間" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
+<section id="s3b" class="sec bg-linen"><div class="wrap c"><img class="star-logo" src="img/tannerhof_star_logo.png" alt="タナホフのロゴの星" width="72" height="76" decoding="async"><h2>タナホフの星に<br>込められた考え方。</h2>
+<p>私は以前、現地でタナホフのロゴに描かれている星の意味を教えていただきました。</p>
+<p class="saying">「下に土地があるというイメージで、上が空。その間に私たちは生きることを許されている」</p>
+<figure class="photo star-fig"><img src="img/y2026_star_drawing.jpg" alt="タナホフで星の意味を教えていただいたときに描いてもらった図。上に空、下に土地、星の5つの先に水・植物・栄養・運動・心（ドイツ語）" loading="lazy" decoding="async"><figcaption><span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+<p>星の5つの先は、水・植物・栄養・運動・心を表しています（クナイプの考え方）。</p>
+<p>私たちが生きていく上で大切にしたいものを、タナホフはホテル全体で表現しています。</p>
+<p class="lead-strong">あなたは、ご自身が大切にしている考え方を、日々の暮らしや会社の経営の中でどのように表現していますか？</p></div></section>
+<div class="pblock bg-linen"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2019_080.jpg" alt="湖のほとりの芝生でくつろぐ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_032.jpg" alt="木の床の部屋でのヨガ" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_053.jpg" alt="キャンドルのともる夕食の席" loading="lazy" decoding="async"></figure><figure class="w"><img src="img/y2019_093.jpg" alt="暖炉のあるラウンジ" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
+<section id="s4" class="sec bg-paper"><div class="wrap"><div class="c"><p class="pill">2026年の5泊6日</p><h2>思いきり楽しむ。<br>何もしない時間も楽しむ。</h2>
+<p>私たちは、この6日間に予定を詰め込みません。</p>
+<p>ホテルのプログラムを楽しむことも、湖で泳ぐことも、山を眺めながら一人で過ごすこともできます。</p>
+<p>何もしない時間も、今回のリトリートで大切にしている時間です。</p>
+<p>そして夜には、同じように自分の仕事や人生に覚悟を持つ仲間と、これからの未来を語り合います。</p></div>
+    <div class="grid4">
+      <figure><img src="img/y2026_035.jpg" alt="山のふもとに建つタナホフ" decoding="async"><figcaption><b>朝</b>山のふもとで、カウベルの音で目を覚ます<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+      <figure><img src="img/y2026_073.jpg" alt="野菜たっぷりのサラダとスープ" decoding="async"><figcaption><b>食卓</b>地元とオーガニックの食材<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+      <figure><img src="img/y2026s_hike_view.jpg" alt="山の展望台に立つ仲間たち" decoding="async"><figcaption><b>山</b>仲間と、山を歩く<span class="cap-yr">2026年 ビオホテルツアー参加者</span></figcaption></figure>
+      <figure><img src="img/y2026_187.jpg" alt="山を望む屋外プール" decoding="async"><figcaption><b>戻る</b>プールとサウナで頭を空にして、また語る<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
     </div>
-    <p class="c">ここでは、いつもの肩書きから少し離れて、<br>本当に挑戦したいことを、<br>飾らずに話せるようになります。<br>その言葉に、仲間が自分の経験や知恵を重ねていく。</p>
-    <p class="c lead-strong">心から自分に戻れる場所だからこそ、<br>次の挑戦を、本気で語り合える。</p>
-    <p class="c">だから私は、この森を、<br>未来会議の場所に選びました。</p>
-  </div>
-  <figure class="ph-wide" style="margin:30px 0 0"><img src="img/y2026_group2.jpg" alt="ラウンジに集まった2026年ビオホテルツアーの仲間たち" loading="lazy" decoding="async"><figcaption>2026年 ビオホテルツアー参加者</figcaption></figure>
-</section>
-
-<section id="chg-2027" class="sec bg-paper">
-  <div class="wrap c">
-    <h2>毎年、ここから<br>事業の未来を<br>スタートさせる。</h2>
-    <p>2026年の夏、<br>一緒にタナホフを訪れた参加者の方々から、<br>毎年ここでみんなと会いたい、<br>自分の事業の未来を<br>毎年ここからスタートさせたい<br>というお話をいただきました。</p>
-    <p>その言葉をきっかけに、<br>これまでのビオホテルツアーを、<br><span class="nw">オーガニック未来会議</span>という形に<br>変えることにしました。</p>
-    <p>1月から仲間との対話を始め、<br>6月にはあなたと<br>タナホフで5泊6日を過ごします。</p>
-    <p class="lead-strong">一人ひとりが<br>自分の事業の挑戦を発表し、<br>仲間が応援を返します。<br>最終日には、次の一年の挑戦を<br>自分の言葉で宣言します。</p>
-  </div>
-</section>
-
-<section id="chg-why" class="sec bg-linen">
-  <div class="wrap c">
-    <h2>なぜ、<br>他の場所ではなく、<br>タナホフなのか。</h2>
-    <p class="lead-strong">正直に言うと、その理由は、<br>ここに来た人にしか<br>わからないと思います。</p>
-    <p>タナホフは、<br>約100年前に一人の医師がつくった<br>療養所から続くビオホテルです。<br>私は、<span class="nw">世界最高峰</span>の<br>ビオホテルだと感じています。</p>
-    <p>世界中を旅し、<br>ニュージーランドの湖畔で<br>半自給生活を送る著者の四角大輔さんは、<br>タナホフを世界で一番素晴らしいホテルだと言って、<br>3回も戻ってきてくださいました。</p>
-    <p>コロナ禍に入るまでは、<br>私も四角さんと一緒に<br>このホテルのツアーを主催していました。</p>
-    <p>私は今でも、<br>四角さんの言葉を信じています。</p>
-  </div>
-  <figure class="ph-wide ph-tree"><img src="img/y2026_291.jpg" alt="タナホフの森の大きな木" loading="lazy" decoding="async"><figcaption>タナホフの「パワースポット」と言われているところ。<br>エネルギーが集まる場所です。<br>ここにいると、本当に魂が浄化される気がします。<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-  <div class="wrap c">
-    <p class="saying">ここに来ることで<br>人生も事業も変えていけるっていう<br>自信と確信が得られる場所だと<br>思っています。</p>
-    <p>正直、タナホフの魅力は、<br>言葉では語り尽くせません。</p>
-  </div>
-</section>
-
+    <div class="grid4">
+      <figure><img src="img/y2026_sunset.jpg" alt="タナホフの庭から見た、ピンクと紫に染まる夕焼け" loading="lazy" decoding="async"><figcaption><b>夕焼け</b>毎回、息をのむほどきれいな空<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+      <figure><img src="img/y2026_night.jpg" alt="日が沈んだあと、灯りがともる山あいの村" loading="lazy" decoding="async"><figcaption><b>夜</b>山あいの村に、灯りがともるころ<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+      <figure><img src="img/y2026_room.jpg" alt="木の床と、緑が見える窓のあるタナホフの客室" loading="lazy" decoding="async"><figcaption><b>お部屋</b>木の床と、緑が見える窓<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+      <figure><img src="img/y2026_tower.jpg" alt="森のそばの草地に建つ、木のタワー" loading="lazy" decoding="async"><figcaption><b>タワー</b>森のそばに建つ、木のタワー<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
+    </div>
+    <p class="c" style="margin-top:28px">2026年の旅の様子は、動画でも見られます。</p>
+    <div class="igbox">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbMJ9R9oyxl/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:12px;margin:0 auto;max-width:420px;width:100%;"><a href="https://www.instagram.com/reel/DbMJ9R9oyxl/" target="_blank" rel="noopener">Instagramで動画を見る</a></blockquote>
+      <a class="iglink" href="https://www.instagram.com/reel/DbMJ9R9oyxl/" target="_blank" rel="noopener">Instagramで動画を見る</a>
+    </div>
+<p class="c">2026年、私たちはタナホフでこんな時間を過ごしました。</p><ol class="dayflow"><li><b>朝</b>カウベルの音で目を覚まし、オーガニックの朝食を楽しみました。</li><li><b>午前</b>ホテルのプログラムに自由に参加したり、それぞれの時間を過ごしたりしました。</li><li><b>午後</b>プールやサウナを楽しみ、自由に時間を過ごしました。</li><li><b>夕方</b>山あいの村の美しい夕焼けを楽しみました。</li><li><b>夜</b>仲間と一緒に夕食をいただきました。</li></ol><div class="afterc"><p class="pill pill-o">暖炉の部屋</p><p>2027年は、希望する方には、夜は毎晩最大30分間、2名までが語れる時間があります。</p></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2018_007.jpg" alt="自転車で出かける仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_001.jpg" alt="ゴンドラから山を眺める仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_022.jpg" alt="村を見下ろす丘での記念写真" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p></div></div>
 <section id="voices" class="sec bg-paper">
   <div class="wrap">
     <div class="c">
-      <h2>タナホフを<br>訪れた方々の声</h2>
+      <h2>2026年、<br>タナホフで一緒に過ごした仲間たち。</h2><p>2026年に参加されたみなさんが、タナホフで過ごした時間について感想を寄せてくださいました。</p>
     </div>
     <div class="bub"><span class="av" aria-hidden="true"></span><div><p class="note-s" style="margin:0 0 4px">2026年 ビオホテルツアー参加者</p><p class="big">「<mark class="mk1">もっと自由に生きていいんだ</mark>、もっと楽しんでいいんだ。」</p><p>自然ってこんなに大きいんだ、自分ってこんなに自由でいいんだ。もっと広い視点で、もっと自由に生きていいんだ、もっと楽しんでいいんだって気が付いて、「しなければならない」を少し手放せたかなと思います。</p></div></div>
     <div class="bub r"><div><p class="note-s" style="margin:0 0 4px">2026年 ビオホテルツアー参加者</p><p class="big">「初めて会ったとは思えないぐらい、<mark class="mk3">濃厚で楽しい時間</mark>。」</p><p>初めてのビオホテル体験で、まず大切な仲間に出会えました。初めて会ったとは思えないぐらい、すごく濃厚で楽しい時間を過ごさせてもらって、すぐに打ち解けて仲良くなれたのが、本当に最大の得たものです。</p></div><span class="av" aria-hidden="true"></span></div>
@@ -529,110 +583,27 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
     <a class="btn" href="#apply" data-cta="voices">お席を確保する</a>
   </div>
 </section>
-
-<section id="chg-msg" class="sec bg-mist">
-  <div class="wrap">
-    <div class="c">
-      <p class="pill">私からのメッセージ</p>
-      <h2>私が、この森に<br>戻り続ける理由。</h2>
-      <p class="lead-strong">私は2017年から2021年までに5回、<br>2026年の夏に<br>6回目のタナホフを訪れました。</p>
-    </div>
-    <div class="ph" style="margin:0 0 6px"><img src="img/y2018_058.jpg" alt="タナホフの看板と、うしろの森と山" loading="lazy" decoding="async"></div>
-    <p class="ph-cap" style="margin:0 0 14px">タナホフの入口（2018年 ビオホテルツアーにて）</p>
-    <div class="c">
-      <p class="lead-strong">私がタナホフに戻り続けるのは、<br>こんなに素晴らしい場所が<br>この世に存在するんだろうかと<br>思うほど、<br>この場所が大好きだからです。</p>
-    </div>
-    <div class="qwords">
-      <p>最近の私は、<mark>目に見えないもの</mark>を、<br>以前にも増して大切にするように<br>なりました。</p>
-      <p>信じれば、そこにある。<br>確信したとき、<br>現実は本当に動きます。<br>私は、そう感じています。</p>
-      <p>毎年、この森で<br>あなたと会いたい。</p>
-    </div>
-  </div>
-</section>
-
-<section id="invite" class="sec bg-linen">
-  <div class="wrap c">
-    <p class="pill">ご招待</p>
-    <h2>あなたに、<br>声をかけた理由。</h2>
-    <p>自分がいなくても、会社は回る。<br>だからこそ、自分の役目は、<br>外に出ていくこと。</p>
-    <p>新しい商機に出会い、人とつながり、<br>次の一年に生きるものを、持ち帰ること。</p>
-    <p class="saying">「商機も、人脈も、仲間も、<br>最後は本質でつながっている。」</p>
-    <p>そう思っているあなたと、<br>次の一年を語り合いたいと思いました。</p>
-    <p class="lead-strong">仲間の挑戦を、心から応援したい。<br>そして、自分の挑戦も、<br>仲間に応援してもらいたい。</p>
-    <p>だから、この未来会議では、<br>あなたの挑戦を、仲間が応援します。<br>そして、あなたも、仲間の挑戦に力を貸す。<br>応援の循環を巻き起こすそのスタート地点が<br><span class="nw">オーガニック未来会議です。</span></p>
-    <p class="lead-strong"><span class="nw">「オーガニックが、あたりまえ。」</span>な社会へ。<br>あなたと叶えられたら嬉しいです。</p>
-    <p class="sign">レムケなつこ</p>
-  </div>
-  <div class="wrap"><div class="ph"><img src="img/y2019_group_big.jpg" alt="タナホフの前で並ぶ、2019年のツアーの仲間たち" loading="lazy" decoding="async"></div>
-    <p class="ph-cap">2019年 ビオホテルツアー参加者</p></div>
-</section>
-
-<section class="sec bg-mist">
-  <div class="wrap c">
-    <h2>仲間の知恵が集まると、<br>次の一年は<br>どんなに面白くなるだろう。</h2>
-    <p>ここに集まるのは、<br>日々の経営に本気で向き合っている仲間です。</p>
-    <p>あなたが積み重ねてきた経験は、<br>仲間の力になります。<br>仲間の知恵は、<br>あなたの次の一年の挑戦にも<br>生きるはずです。</p>
-    <div class="bring3">
-      <p class="bring3-h">次の3つを持ち寄りましょう。</p>
-      <ol>
-        <li>次の一年に挑戦したいこと</li>
-        <li>今、ほしい知恵やつながり</li>
-        <li>仲間のために生かせる経験やつながり</li>
-      </ol>
-    </div>
-    <p>私がこの未来会議で生み出したいのは、<br>こんな会話です。</p>
-    <p class="saying">「それなら、私の知り合いを紹介するよ」<br>「この人とこの人は、<br>絶対つながった方がいいよね」<br>「私もそれ、やりたいと思ってた。<br>手伝えること、ある？」</p>
-    <p>そんな一言から生まれたつながりが、<br>帰国後には本当の意味での協業に<br>育っていけばいいなと思っています。</p>
-    <p>肩書きや事業の大きさにかかわらず、<br>一人ひとりが自分の経験を持ち寄ることで、<br>私たちにできることは<br>もっと増えるはずです。</p>
-  </div>
-  <div class="wrap"><div class="ph"><img src="img/y2018_028.jpg" alt="タナホフのバルコニーで、山を背に笑う仲間たち" loading="lazy" decoding="async"></div>
-    <p class="ph-cap">2018年 ビオホテルツアー参加者</p></div>
-</section>
-
-<section class="sec bg-paper">
-  <div class="wrap">
-    <div class="c">
-      <p class="pill">2026年の5泊6日</p>
-      <h2>語る、食べる、<br>歩く、戻る。<br>タナホフの5泊6日。</h2>
-    </div>
-    <p class="c lead-strong">語る：事業も、生き方も、あり方も。</p>
-    <div class="grid4">
-      <figure><img src="img/y2026_035.jpg" alt="山のふもとに建つタナホフ" decoding="async"><figcaption><b>朝</b>山のふもとで、カウベルの音で目を覚ます<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-      <figure><img src="img/y2026_073.jpg" alt="野菜たっぷりのサラダとスープ" decoding="async"><figcaption><b>食卓</b>地元とオーガニックの食材<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-      <figure><img src="img/y2026s_hike_view.jpg" alt="山の展望台に立つ仲間たち" decoding="async"><figcaption><b>山</b>仲間と、山を歩く<span class="cap-yr">2026年 ビオホテルツアー参加者</span></figcaption></figure>
-      <figure><img src="img/y2026_187.jpg" alt="山を望む屋外プール" decoding="async"><figcaption><b>戻る</b>プールとサウナで頭を空にして、また語る<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-    </div>
-    <div class="grid4">
-      <figure><img src="img/y2026_sunset.jpg" alt="タナホフの庭から見た、ピンクと紫に染まる夕焼け" loading="lazy" decoding="async"><figcaption><b>夕焼け</b>毎回、息をのむほどきれいな空<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-      <figure><img src="img/y2026_night.jpg" alt="日が沈んだあと、灯りがともる山あいの村" loading="lazy" decoding="async"><figcaption><b>夜</b>山あいの村に、灯りがともるころ<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-      <figure><img src="img/y2026_room.jpg" alt="木の床と、緑が見える窓のあるタナホフの客室" loading="lazy" decoding="async"><figcaption><b>お部屋</b>木の床と、緑が見える窓<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-      <figure><img src="img/y2026_tower.jpg" alt="森のそばの草地に建つ、木のタワー" loading="lazy" decoding="async"><figcaption><b>タワー</b>森のそばに建つ、木のタワー<span class="cap-yr">2026年 ビオホテルツアーにて</span></figcaption></figure>
-    </div>
-    <p class="c" style="margin-top:28px">2026年の旅の様子は、動画でも見られます。</p>
-    <div class="igbox">
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbMJ9R9oyxl/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:12px;margin:0 auto;max-width:420px;width:100%;"><a href="https://www.instagram.com/reel/DbMJ9R9oyxl/" target="_blank" rel="noopener">Instagramで動画を見る</a></blockquote>
-      <a class="iglink" href="https://www.instagram.com/reel/DbMJ9R9oyxl/" target="_blank" rel="noopener">Instagramで動画を見る</a>
-    </div>
-  </div>
-</section>
-
-<section id="chg-flow" class="sec bg-forest">
-  <div class="wrap">
-    <div class="c">
-      <h2>未来会議の流れ</h2>
-    </div>
-    <ol class="flow3 nonum">
-      <li><b>1月〜6月｜<br>仲間との対話</b>1月に顔合わせ、2月・4月・6月にオンラインで集まり、夏までに全員が一度は持ち寄ったテーマについて話します。1月の顔合わせの前に、ご希望の方は参加者どうしで「次の一年、最初の一歩」をひと言ずつ送り合います。</li>
-      <li class="opt"><b>6月26日（土）｜<br>ドイツ人バイヤーとの商談会<br>（任意参加）</b>ミュンヘンで開催する、5泊6日とは別の1日です。詳細は後日ご案内します。参加をご希望の方は、申込欄にチェックを入れてください。</li>
-      <li><b>6月27日〜7月2日｜<br>タナホフで未来会議</b>2日目と4日目の午後に、一人ずつ挑戦を発表します。<br>最終日には、次の一年の宣言を行います。</li>
-    </ol>
-    <p class="c lead-strong">旅の終わりに持ち帰るのは、<br>自分の言葉になった、次の一年の挑戦と、<br>帰国してから踏み出す、最初の一歩です。</p>
-    <div class="afterc"><p class="pill pill-o">ご一緒する方々</p><p>参加が決まった方から、ご本人の了承を得た範囲で、事業の取り組みや次の挑戦をご紹介します。</p></div>
-    <div class="ph"><img src="img/y2026_group3_fv.jpg" alt="タナホフのテラスで、笑顔で乾杯する2026年の仲間たち" loading="lazy" decoding="async"></div>
-    <p class="ph-cap">2026年 ビオホテルツアー参加者</p>
-  </div>
-</section>
-
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2019_069.jpg" alt="山あいの駅で電車の前に立つ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_082.jpg" alt="ワークショップを楽しむ仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2019_019.jpg" alt="バーで笑い合う仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2019年 ビオホテルツアーにて</p></div></div>
+<section id="s6" class="sec bg-mist"><div class="wrap c"><p class="pill">私からのメッセージ</p><h2>私が、この森に<br>戻り続ける理由。</h2>
+<p>私は2017年から2021年までに5回、2026年の夏に6回目のタナホフを訪れました。</p>
+<p>コロナ禍までは、作家の四角大輔さんと一緒にタナホフへのツアーを主催していました。</p>
+<p>四角さんは、音楽プロデューサーとして平井堅さんや絢香さん、Superflyなどを手がけ、10回のミリオンヒットを記録した方です。レコード会社を辞めた後はニュージーランドの湖畔の森に移住し、現在はご家族と自給自足に近い暮らしを送りながら、『超ミニマル主義』などの著書を通じて、ご自身の生き方を伝えています。</p>
+<p>世界中を旅してきた四角さんも、タナホフを「世界で一番素晴らしいホテル」とおっしゃって、3回もこの場所に戻ってきました。</p>
+<div class="pgrid"><figure class="w"><img src="img/y2018_062.jpg" alt="ピアノのある部屋での集合写真" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_076.jpg" alt="笑顔の仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2018_086.jpg" alt="ピアノのあるホールでくつろぐ仲間たち" loading="lazy" decoding="async"></figure></div><p class="pcap">2018年 ビオホテルツアーにて</p>
+<p>私がタナホフに戻り続けるのは、こんなに素晴らしい場所がこの世に存在するんだろうかと思うほど、この場所が大好きだからです。</p>
+<p>ここは、オーガニックだけでは説明しきれない場所です。<br>多分、来た人にしかわからないと思います。</p>
+<p>2017年に参加してくださった「道草」主宰の志知純子さんは、その後、会社員を卒業し、東京から長野へ移住されました。</p>
+<p>純子さんは約10年後に、こんな言葉を書いてくださいました。</p>
+<p>「あのときの体感の記憶が、自分の人生の道しるべになっていたのかもしれない」</p>
+<p>今回私があなたにお声がけしたのは、大好きなこの場所で一緒に時間を過ごし、お互いが実現したい未来について話したいからです。</p>
+<p>毎年、この森で会って、お互いが叶えたい未来を語り合える。</p>
+<p>そんな仲間との時間を、私は大切にしていきたいです。</p>
+<p class="sign c">レムケなつこ</p></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure class="w"><img src="img/y2026s_museum_meadow.jpg" alt="野外博物館の草地で話を聞く仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2026s_munich_street.jpg" alt="ミュンヘンの街で手を広げる仲間たち" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_291.jpg" alt="ホテルの庭の古木" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
+<section id="s8b" class="sec bg-paper"><div class="wrap c"><h2>タナホフで決めたことを、<br>日常へ。</h2><div class="afterc" style="text-align:left"><p>帰る朝には、みなさんにご自身で決めたこれからの一文を言葉にしていただきます。</p>
+<p>帰国の約1か月後には、動かし始めた一歩を同じ仲間と確かめるオンラインの振り返り会を1回開催します（任意参加・日時と実施方法は決まり次第お知らせします）。</p>
+<p>その後も、参加者のグループの中で、会いたい人同士が自由に会うことができます。</p></div></div></section>
+<div class="pblock bg-paper"><div class="wrap"><div class="pgrid"><figure><img src="img/y2026_021.jpg" alt="山と空を映す屋外プール" loading="lazy" decoding="async"></figure><figure><img src="img/y2026_045.jpg" alt="森へ続く山道" loading="lazy" decoding="async"></figure></div><p class="pcap">2026年 ビオホテルツアーにて</p></div></div>
 <section id="info" class="sec bg-mist">
   <div class="wrap">
     <div class="c"><p class="pill">日程・参加費・キャンセル</p>
@@ -718,32 +689,26 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
     </details>
   </div>
 </section>
-
-
 <section id="chg-last" class="sec bg-forest sec-top0">
-  <figure class="ph-wide ph-lake"><img src="img/y2019_052.jpg" alt="山のふもとの湖で、みんなで泳ぐ仲間たち（2019年）" loading="lazy" decoding="async"><figcaption>アルプス山脈の麓、雪解け水の湖で泳げる時期です。<br>（夏は、この冷たさが最高！）<span class="cap-yr">2019年 ビオホテルツアー参加者</span></figcaption></figure>
-  <div class="wrap c">
-    <p class="pill pill-d">最後に</p>
-    <p class="lead-strong">私たちオーガニックを広める<br>経営者、起業家の<br>成功は正しい。</p>
-    <p>その確信を得ている時、<br>私たちが思い描く社会は<br>作られていくと思う。</p>
-    <p>その確信を得られたとき、<br>全ては思い通りに叶う。<br>あなたにとってもタナホフが<br>そんな場になることを祈って。</p>
-    <p class="sign c">レムケなつこ</p>
-    <p class="c">お席確保代（前金）€500のお支払いで、お席が確定します。</p>
-    <a class="btn" href="#apply" data-cta="last">お席を確保する</a>
-    <p class="c note-s" style="margin-top:14px">申し込む前に、どんな会かを、私が15分ほどお話しします（ご希望の方だけ・オンライン）。<br><a href="mailto:school@iob.bio?subject=%E6%9C%AA%E6%9D%A5%E4%BC%9A%E8%AD%B0%2015%E5%88%86%E3%81%AE%E3%81%8A%E8%A9%B1" style="color:inherit">school@iob.bio</a> へ、ひとことお送りください。</p>
-  </div>
-</section>
-
+  <figure class="ph-wide"><img src="img/y2019_052.jpg" alt="山のふもとの湖で、みんなで泳ぐ仲間たち（2019年）" loading="lazy" decoding="async"><figcaption>アルプス山脈の麓、雪解け水の湖で泳げる時期です。<br>（夏は、この冷たさが最高！）<span class="cap-yr">2019年 ビオホテルツアー参加者</span></figcaption></figure>
+  <div class="wrap c"><p class="pill pill-d">最後に</p><h2>次の一年を、<br>もっとワクワクする一年に。</h2>
+<p>6日間、日常から離れて、大好きなことを思いきり楽しむ。</p>
+<p>美しい自然の中で過ごし、自分がこれから実現したいことを考える。</p>
+<p>そして、お互いの未来を語り合える仲間と出会う。</p>
+<p>私は、目に見えないものを信じるからこそ、目に見える行動を大切にしています。</p>
+<p>タナホフで過ごす6日間を、これからの一年をどう生きるか、自分で決め直す時間にしていただきたいです。</p>
+<p>帰る朝に、こんな言葉を仲間と交わせたら嬉しいです。</p>
+<p class="bigq">「自分が本当にやりたいことを思い出した。この仲間と、来年までに動かす」</p>
+<p class="c">2027年の夏、タナホフで一緒に6日間を過ごしませんか？</p>
+<a class="btn" href="#apply" data-cta="last">お席を確保する</a>
+<p class="c note-s" style="margin-top:14px">申し込む前に、どんな会かを、私が15分ほどお話しします（ご希望の方だけ・オンライン）。<br><a href="mailto:school@iob.bio?subject=%E6%9C%AA%E6%9D%A5%E4%BC%9A%E8%AD%B0%2015%E5%88%86%E3%81%AE%E3%81%8A%E8%A9%B1" style="color:inherit">school@iob.bio</a> へ、ひとことお送りください。</p>
+  </div></section>
 <section id="apply" class="band-paper">
   <div class="wrap">
     <div class="c"><p class="pill">お申し込み</p>
     <h2>お席の確保は、<br>3ステップ。</h2></div>
     <div class="icard ic-sum">
-      <div class="ics-price">
-        <div class="ics-p ics-early"><span class="ics-tag">早割</span><b>€2,360</b><small>2026年12月31日まで</small></div>
-        <div class="ics-p"><span class="ics-tag">一般</span><b>€2,510</b><small>2027年1月以降</small></div>
-      </div>
-      <dl class="ics-dl">
+            <dl class="ics-dl">
         <dt>お席確保代（前金）</dt><dd><b>€500</b>（お申し込み時）</dd>
         <dt>残金</dt><dd>2027年4月末まで</dd>
         <dt>定員</dt><dd><b>10名</b>（お申し込み順）<br><span class="ics-s">10名になった時点で締め切ります</span></dd>
@@ -829,7 +794,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
 <div id="stickyCta"><a href="#apply">お申し込みはこちら</a></div>
 
 <footer>
-  © オーガニック未来会議 / Institut für Organic Business GmbH<br>
+  © Institut für Organic Business GmbH<br>
   お問い合わせ：school@iob.bio
 </footer>
 
@@ -842,7 +807,7 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
   var SRC = (function(){
     var s = (new URLSearchParams(location.search).get("src") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 20);
     try { if (s) sessionStorage.setItem("fc27_src", s); else s = sessionStorage.getItem("fc27_src") || ""; } catch (e) {}
-    return s || "direct";
+    return s || "v2";
   })();
 
   var form = document.getElementById("applyForm");
@@ -882,8 +847,8 @@ footer{padding:40px 20px 48px;text-align:center;font-size:12px;color:var(--sub);
       setTimeout(function(){ window.location.href = link; }, 900);
     }
     function fallback(){
-      var body = "オーガニック未来会議2027（タナホフ）に申し込みます。\n\nお名前：" + name + "\nローマ字：" + roman + "\nご住所：" + address + "\nメールアドレス：" + email + "\nお支払い方法：" + method + "\nご一緒に参加される方・ご質問：" + note + "\nキャンセルポリシーに同意します。\n";
-      document.getElementById("fallbackMail").href = "mailto:school@iob.bio?subject=" + encodeURIComponent("オーガニック未来会議2027 お申し込み（" + name + "）") + "&body=" + encodeURIComponent(body);
+      var body = "タナホフ2027（2027年6月27日〜7月2日）に申し込みます。\n\nお名前：" + name + "\nローマ字：" + roman + "\nご住所：" + address + "\nメールアドレス：" + email + "\nお支払い方法：" + method + "\nご一緒に参加される方・ご質問：" + note + "\nキャンセルポリシーに同意します。\n";
+      document.getElementById("fallbackMail").href = "mailto:school@iob.bio?subject=" + encodeURIComponent("タナホフ2027 お申し込み（" + name + "）") + "&body=" + encodeURIComponent(body);
       show("fallback");
     }
     if (!GAS_URL || GAS_URL.indexOf("http") !== 0) { fallback(); return; }
