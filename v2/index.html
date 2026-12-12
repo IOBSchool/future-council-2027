@@ -756,6 +756,19 @@ mark.y{background:linear-gradient(transparent 58%,#ffe066 58%);color:inherit;fon
         <textarea id="f-challenge" name="challenge" rows="2"></textarea>
       </div>
       <div class="field">
+        <label>領収書</label>
+        <p class="help">領収書は、来年の残金のお支払いのときにお送りします。</p>
+        <div class="check">
+          <input type="checkbox" id="f-receipt">
+          <label for="f-receipt">領収書を希望します（任意）</label>
+        </div>
+        <div id="receiptBox" style="display:none;margin-top:12px">
+          <label for="f-receipt-name">領収書の宛名<span class="req">必須</span></label>
+          <p class="help">会社名・屋号・お名前など、領収書に書く宛名をお書きください。項目は「ドイツオーガニック視察ツアー参加費」となります。</p>
+          <input type="text" id="f-receipt-name" name="receiptName" autocomplete="organization">
+        </div>
+      </div>
+      <div class="field">
         <div class="check">
           <input type="checkbox" id="f-messe">
           <label for="f-messe">ツアー集合前日2027年6月26日（土）に弊社がミュンヘンで主催する「日本ブランド様のためのドイツ人バイヤーとの商談会」にも関心があります。詳細を送ってください。（任意）</label>
@@ -822,6 +835,12 @@ mark.y{background:linear-gradient(transparent 58%,#ffe066 58%);color:inherit;fon
   function showErr(msg){ errBox.textContent = msg; errBox.style.display = "block"; errBox.scrollIntoView({behavior:"smooth", block:"center"}); }
   function show(id){ form.style.display = "none"; var el = document.getElementById(id); el.style.display = "block"; el.scrollIntoView({behavior:"smooth", block:"center"}); }
 
+  document.getElementById("f-receipt").addEventListener("change", function(){
+    var on = this.checked;
+    document.getElementById("receiptBox").style.display = on ? "block" : "none";
+    document.getElementById("f-receipt-name").required = on;
+    if (on) document.getElementById("f-receipt-name").focus();
+  });
   form.addEventListener("submit", function(e){
     e.preventDefault();
     errBox.style.display = "none";
@@ -832,6 +851,10 @@ mark.y{background:linear-gradient(transparent 58%,#ffe066 58%);color:inherit;fon
     // 6/26ミュンヘンの商談会に関心がある人の印（本人 2026-11-16）。GASは note をそのまま記録・通知するので、note の先頭に付ける
     var challenge = document.getElementById("f-challenge").value.trim();
     if (challenge) note = "【なつこへのメッセージ】" + challenge + (note ? "\n" + note : "");
+    // 領収書の希望と宛名（本人 2026-12-12）。商談会の印と同じく note に入れて、記録・通知に残す
+    var wantReceipt = document.getElementById("f-receipt").checked, receiptName = document.getElementById("f-receipt-name").value.trim();
+    if (wantReceipt && !receiptName) { showErr("領収書の宛名を入力してください。"); return; }
+    if (wantReceipt) note = "【領収書希望】宛名：" + receiptName + "／項目：ドイツオーガニック視察ツアー参加費" + (note ? "\n" + note : "");
     if (document.getElementById("f-messe").checked) note = "【6/26ミュンヘン商談会の詳細を希望】" + (note ? " " + note : "");
     if (!name || !roman || !address || !email) { showErr("お名前・ローマ字・ご住所・メールアドレスを入力してください。"); return; }
     if (!/^[A-Za-z][A-Za-z ,.'\-]*$/.test(roman)) { showErr("お名前のローマ字は、英字でお書きください。"); return; }
